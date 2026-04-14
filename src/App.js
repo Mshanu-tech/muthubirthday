@@ -107,7 +107,7 @@ function Firework({ x, y, onDone }) {
     };
     draw();
     return () => cancelAnimationFrame(animId);
-  }, [x, y]);
+  }, [x, y, onDone]);
   return (
     <canvas
       ref={canvasRef}
